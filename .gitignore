@@ -1,0 +1,14 @@
+# Visual Studio Professional stuff
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.aps
+*.suo
+*.exe
+*.pdb
+
+# Leviathan Specific
+LeviathanResults.txt
